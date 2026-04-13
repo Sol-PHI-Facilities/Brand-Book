@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHI Facilities — Brand Book 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&family=Lexend:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+
+:root{
+  --forest:#2B3728; --forest-lt:#384534; --copper:#C8834A; --copper-dk:#9E6030; --copper-lt:#D9A070;
+  --navy:#0E1C2F; --navy-lt:#1A2D44; --gold:#BFA052; --gold-lt:#D4B96A;
+  --iron:#1C1C1C; --iron-lt:#2A2A2A; --ember:#C0392B; --ember-lt:#D9534F;
+  --cream:#F2EDE4; --parchment:#E8DFD0; --ice:#E8EEF4; --chalk:#F0EDEA;
+  --ink:#111111;
+}
+
+body{font-family:'DM Sans',sans-serif;background:var(--ink);color:#EEEBE6;line-height:1.6;overflow-x:hidden;}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  background:rgba(17,17,17,0.95);backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(200,131,74,0.12);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 60px;height:58px;
+}
+.nav-logo{display:flex;align-items:center;gap:14px;}
+.nav-wordmark{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;letter-spacing:0.14em;color:var(--copper);text-transform:uppercase;}
+.nav-sub{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.18em;color:rgba(200,131,74,0.4);text-transform:uppercase;margin-top:2px;}
+.nav-links{display:flex;gap:32px;}
+.nav-links a{font-size:11px;color:rgba(238,235,230,0.35);text-decoration:none;letter-spacing:0.12em;text-transform:uppercase;transition:color 0.2s;}
+.nav-links a:hover{color:var(--copper);}
+
+/* COVER */
+.cover{
+  min-height:100vh;background:var(--forest);
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:100px 80px 80px;position:relative;overflow:hidden;
+}
+.cover-grid{
+  position:absolute;inset:0;
+  background-image:repeating-linear-gradient(0deg,rgba(0,0,0,0.06) 0,rgba(0,0,0,0.06) 1px,transparent 1px,transparent 48px),
+    repeating-linear-gradient(90deg,rgba(0,0,0,0.06) 0,rgba(0,0,0,0.06) 1px,transparent 1px,transparent 48px);
+}
+.cover-glow{position:absolute;top:-100px;right:-100px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(200,131,74,0.07) 0%,transparent 65%);}
+.cover-mark{position:absolute;right:80px;top:50%;transform:translateY(-52%);opacity:0.07;width:420px;}
+.cover-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;color:rgba(200,131,74,0.6);text-transform:uppercase;margin-bottom:24px;position:relative;}
+.cover-h1{font-family:'Playfair Display',serif;font-size:clamp(68px,9.5vw,124px);font-weight:900;line-height:0.88;letter-spacing:-0.02em;color:var(--cream);position:relative;}
+.cover-h1 em{font-style:italic;color:var(--copper);}
+.cover-rule{width:72px;height:2px;background:var(--copper);margin:32px 0;position:relative;}
+.cover-body{font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;color:rgba(242,237,228,0.5);max-width:520px;line-height:1.75;position:relative;}
+.cover-meta{display:flex;gap:52px;margin-top:60px;position:relative;}
+.meta-item{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;}
+.meta-item strong{display:block;color:rgba(200,131,74,0.65);font-weight:400;margin-bottom:4px;}
+.meta-item span{color:rgba(242,237,228,0.3);}
+
+/* SECTIONS */
+.section{padding:96px 80px;}
+.mono-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:16px;}
+.section-headline{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,68px);font-weight:900;line-height:0.92;letter-spacing:-0.01em;margin-bottom:48px;}
+.intro-p{font-size:15px;color:rgba(238,235,230,0.58);line-height:1.88;max-width:700px;margin-bottom:16px;}
+.intro-p strong{font-weight:500;}
+.sub-label{font-family:'Cormorant Garamond',serif;font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:rgba(238,235,230,0.25);margin:64px 0 22px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.055);}
+
+/* LOGO FRAMES */
+.logo-frame{margin-bottom:3px;overflow:hidden;}
+.logo-dark{padding:64px 72px;display:flex;align-items:center;gap:64px;flex-wrap:wrap;}
+.logo-light{padding:64px 72px;display:flex;align-items:center;gap:64px;flex-wrap:wrap;}
+
+/* COLORS */
+.color-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin-bottom:40px;}
+.swatch{aspect-ratio:1;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;}
+.sw-name{font-size:10px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;}
+.sw-hex{font-family:'IBM Plex Mono',monospace;font-size:9px;opacity:0.5;margin-top:3px;}
+
+/* TYPE */
+.type-block{padding:40px 48px;margin-bottom:3px;border:1px solid rgba(255,255,255,0.05);}
+.type-meta{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.18em;color:rgba(238,235,230,0.22);text-transform:uppercase;margin-bottom:18px;}
+
+/* USAGE */
+.usage-pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;}
+.usage-card{padding:40px;border:1px solid rgba(255,255,255,0.05);background:rgba(255,255,255,0.015);}
+.pill{display:inline-block;font-size:9px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;padding:4px 12px;margin-bottom:18px;}
+.pill-do{background:rgba(80,200,120,0.1);color:#50C878;}
+.pill-dont{background:rgba(220,80,80,0.1);color:#DC5050;}
+.usage-text{font-size:13px;color:rgba(238,235,230,0.48);line-height:1.78;}
+
+/* APPS */
+.app-pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;}
+
+/* VOICE */
+.voice-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;}
+.voice-card{padding:36px;border:1px solid rgba(255,255,255,0.05);}
+.voice-word{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;margin-bottom:14px;}
+.voice-quote{font-size:13px;color:rgba(238,235,230,0.42);line-height:1.78;font-style:italic;}
+
+/* DECISION */
+.decision-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;}
+.d-card{padding:44px;border-top:3px solid;}
+.d-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:800;margin-bottom:16px;}
+.d-body{font-size:13px;color:rgba(238,235,230,0.48);line-height:1.8;margin-bottom:18px;}
+.d-tag{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;}
+
+/* MASTER MARK SHOWCASE */
+.master-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-bottom:3px;}
+.master-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 40px;}
+
+footer{padding:56px 80px;border-top:1px solid rgba(255,255,255,0.05);display:flex;justify-content:space-between;align-items:flex-end;}
+footer p{font-size:11px;color:rgba(238,235,230,0.18);letter-spacing:0.05em;line-height:1.8;}
+
+@media(max-width:768px){
+  nav{padding:0 20px;}
+  .cover,.section,footer{padding-left:24px;padding-right:24px;}
+  .color-strip{grid-template-columns:repeat(3,1fr);}
+  .usage-pair,.app-pair,.voice-trio,.decision-trio,.master-grid{grid-template-columns:1fr;}
+  .logo-dark,.logo-light{flex-direction:column;padding:40px 24px;gap:32px;}
+  .cover-meta{flex-direction:column;gap:24px;}
+}
+
+/* KEYFRAMES */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+.cover-h1,.cover-body,.cover-rule{animation:fadeUp 0.9s ease both;}
+.cover-h1{animation-delay:0.1s;}
+.cover-rule{animation-delay:0.3s;}
+.cover-body{animation-delay:0.4s;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+      <circle r="12" cx="16" cy="16" fill="#C8834A"/>
+      <rect x="10" y="-2" width="6" height="8" rx="1.5" fill="#C8834A" transform="rotate(0,16,16) translate(5,2)"/>
+      <rect x="10" y="-2" width="6" height="8" rx="1.5" fill="#C8834A" transform="rotate(72,16,16) translate(5,2)"/>
+      <rect x="10" y="-2" width="6" height="8" rx="1.5" fill="#C8834A" transform="rotate(144,16,16) translate(5,2)"/>
+      <rect x="10" y="-2" width="6" height="8" rx="1.5" fill="#C8834A" transform="rotate(216,16,16) translate(5,2)"/>
+      <rect x="10" y="-2" width="6" height="8" rx="1.5" fill="#C8834A" transform="rotate(288,16,16) translate(5,2)"/>
+      <circle r="10.5" cx="16" cy="16" fill="#2B3728"/>
+      <rect x="10.5" y="7" width="11" height="17" rx="2.5" fill="#E8DFD0"/>
+      <circle cx="16" cy="8.5" r="1.8" fill="#2B3728"/>
+      <rect x="13.5" y="22" width="5" height="3.5" rx="1" fill="#2B3728"/>
+      <text x="16" y="18" font-family="'Barlow Condensed',sans-serif" font-size="5.5" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="0.5">PHI</text>
+    </svg>
+    <div>
+      <div class="nav-wordmark">PHI Facilities</div>
+      <div class="nav-sub">Brand Book 2026</div>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="#logo">Logo</a>
+    <a href="#heritage">Heritage</a>
+    <a href="#command">Command</a>
+    <a href="#iron">Iron</a>
+    <a href="#decision">Decide</a>
+  </div>
+</nav>
+
+<!-- COVER -->
+<section class="cover">
+  <div class="cover-grid"></div>
+  <div class="cover-glow"></div>
+  <!-- Watermark gear SVG -->
+  <svg class="cover-mark" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g transform="translate(150,150)">
+      <circle r="100" fill="white"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(0)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(36)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(72)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(108)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(144)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(180)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(216)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(252)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(288)"/>
+      <rect x="-9" y="-118" width="18" height="26" rx="3" fill="white" transform="rotate(324)"/>
+      <circle r="90" fill="none" stroke="white" stroke-width="2"/>
+      <rect x="-36" y="-58" width="72" height="102" rx="10" fill="white"/>
+      <circle cx="0" cy="-52" r="9" fill="rgba(0,0,0,0.3)"/>
+      <rect x="-12" y="38" width="24" height="10" rx="3" fill="rgba(0,0,0,0.2)"/>
+    </g>
+  </svg>
+  <div class="cover-eyebrow">Patriot Holdings International · Rebrand 2026</div>
+  <h1 class="cover-h1">PHI<br><em>Facilities</em></h1>
+  <div class="cover-rule"></div>
+  <p class="cover-body">A complete brand identity system for the client-facing transition from Patriot Holdings International — three colorways, one mark, built for a veteran-led national facilities and construction organization operating across the United States.</p>
+  <div class="cover-meta">
+    <div class="meta-item"><strong>Client</strong><span>PHI Facilities</span></div>
+    <div class="meta-item"><strong>Parent</strong><span>Patriot Holdings Intl.</span></div>
+    <div class="meta-item"><strong>Domain</strong><span>phifacilities.com</span></div>
+    <div class="meta-item"><strong>Market</strong><span>United States</span></div>
+    <div class="meta-item"><strong>Year</strong><span>2026</span></div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section" style="padding-top:72px;padding-bottom:72px;border-top:1px solid rgba(200,131,74,0.1);">
+  <div class="mono-tag" style="color:rgba(200,131,74,0.55);">The Identity</div>
+  <div class="section-headline" style="color:var(--cream);">One Mark.<br>Three Worlds.</div>
+  <p class="intro-p">The PHI Facilities logo mark is a <strong style="color:var(--copper);">gear with a centered military dog tag</strong>. The gear speaks to facilities, construction, and mechanical craft. The dog tag speaks directly to the veteran-led culture at the heart of Patriot Holdings International — a service identity that doesn't need to be announced, only recognized.</p>
+  <p class="intro-p">Both elements are inseparable: the tag lives inside the gear, always. "PHI" is stamped large at center; "FACILITIES" fits on the tag below it. Three stars mark the veteran signal. The mark scales from a favicon to a building-side banner.</p>
+  <p class="intro-p">Three colorways are presented — <strong style="color:var(--copper);">Heritage</strong> (forest green and copper, continuous with original PHI branding), <strong style="color:var(--gold);">Command</strong> (navy and gold, institutional authority), and <strong style="color:var(--ember);">Iron</strong> (charcoal and ember red, field-forward). Each has its own full brand system. All share the same mark.</p>
+</section>
+
+<!-- ═══ LOGO SYSTEM SECTION ═══ -->
+<section class="section" id="logo" style="background:rgba(43,55,40,0.12);border-top:1px solid rgba(200,131,74,0.12);padding-top:80px;padding-bottom:80px;">
+  <div class="mono-tag" style="color:rgba(200,131,74,0.55);">Logo System</div>
+  <div class="section-headline" style="color:var(--cream);">The Mark</div>
+
+  <!-- THREE MASTER MARKS side by side -->
+  <div class="master-grid">
+
+    <!-- Heritage -->
+    <div class="master-cell" style="background:#2B3728;">
+      <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(90,90)">
+          <circle r="76" fill="#C8834A"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(0)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(36)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(72)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(108)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(144)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(180)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(216)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(252)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(288)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C8834A" transform="rotate(324)"/>
+          <circle r="68" fill="#2B3728"/>
+          <!-- bore -->
+          <circle r="13" fill="#C8834A"/>
+          <circle r="7.5" fill="#2B3728"/>
+          <!-- tag -->
+          <circle cx="0" cy="-32" r="6" fill="#1A1A1A" stroke="#C8834A" stroke-width="2"/>
+          <circle cx="0" cy="-32" r="3" fill="#C8834A"/>
+          <rect x="-22" y="-26" width="44" height="62" rx="7" fill="#E8DFD0"/>
+          <rect x="-7" y="30" width="14" height="8" rx="3" fill="#2B3728"/>
+          <!-- PHI -->
+          <text x="0" y="-5" font-family="'Barlow Condensed',sans-serif" font-size="20" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="2">PHI</text>
+          <line x1="-16" y1="2" x2="16" y2="2" stroke="#9E6030" stroke-width="0.8" opacity="0.5"/>
+          <!-- FACILITIES - condensed to fit tag width 44px, font-size 7 -->
+          <text x="0" y="13" font-family="'Barlow Condensed',sans-serif" font-size="7" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="2.5">FACILITIES</text>
+          <text x="0" y="24" font-family="serif" font-size="7" fill="#9E6030" text-anchor="middle">★  ★  ★</text>
+          <!-- stars on gear -->
+          <text x="-48" y="4" font-size="10" fill="#C8834A" text-anchor="middle" opacity="0.45">★</text>
+          <text x="48"  y="4" font-size="10" fill="#C8834A" text-anchor="middle" opacity="0.45">★</text>
+        </g>
+      </svg>
+      <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:600;letter-spacing:4px;color:rgba(200,131,74,0.6);text-transform:uppercase;margin-top:20px;">Heritage</div>
+    </div>
+
+    <!-- Command -->
+    <div class="master-cell" style="background:#0E1C2F;">
+      <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(90,90)">
+          <circle r="76" fill="#BFA052"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(0)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(36)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(72)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(108)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(144)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(180)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(216)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(252)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(288)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#BFA052" transform="rotate(324)"/>
+          <circle r="68" fill="#0E1C2F"/>
+          <circle r="13" fill="#BFA052"/>
+          <circle r="7.5" fill="#0E1C2F"/>
+          <circle cx="0" cy="-32" r="6" fill="#070E18" stroke="#BFA052" stroke-width="2"/>
+          <circle cx="0" cy="-32" r="3" fill="#BFA052"/>
+          <rect x="-22" y="-26" width="44" height="62" rx="7" fill="#E8EEF4"/>
+          <rect x="-7" y="30" width="14" height="8" rx="3" fill="#0E1C2F"/>
+          <text x="0" y="-5" font-family="'Barlow Condensed',sans-serif" font-size="20" font-weight="800" fill="#0E1C2F" text-anchor="middle" letter-spacing="2">PHI</text>
+          <line x1="-16" y1="2" x2="16" y2="2" stroke="#BFA052" stroke-width="0.8" opacity="0.6"/>
+          <text x="0" y="13" font-family="'Barlow Condensed',sans-serif" font-size="7" font-weight="700" fill="#1A3A6B" text-anchor="middle" letter-spacing="2.5">FACILITIES</text>
+          <text x="0" y="24" font-family="serif" font-size="7" fill="#BFA052" text-anchor="middle">★  ★  ★</text>
+          <text x="-48" y="4" font-size="10" fill="#BFA052" text-anchor="middle" opacity="0.4">★</text>
+          <text x="48"  y="4" font-size="10" fill="#BFA052" text-anchor="middle" opacity="0.4">★</text>
+        </g>
+      </svg>
+      <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:600;letter-spacing:4px;color:rgba(191,160,82,0.6);text-transform:uppercase;margin-top:20px;">Command</div>
+    </div>
+
+    <!-- Iron -->
+    <div class="master-cell" style="background:#1C1C1C;">
+      <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(90,90)">
+          <circle r="76" fill="#C0392B"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(0)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(36)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(72)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(108)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(144)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(180)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(216)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(252)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(288)"/>
+          <rect x="-9" y="-88" width="18" height="22" rx="3" fill="#C0392B" transform="rotate(324)"/>
+          <circle r="68" fill="#1C1C1C"/>
+          <circle r="13" fill="#C0392B"/>
+          <circle r="7.5" fill="#1C1C1C"/>
+          <circle cx="0" cy="-32" r="6" fill="#0A0A0A" stroke="#C0392B" stroke-width="2"/>
+          <circle cx="0" cy="-32" r="3" fill="#C0392B"/>
+          <rect x="-22" y="-26" width="44" height="62" rx="7" fill="#F0EDEA"/>
+          <rect x="-7" y="30" width="14" height="8" rx="3" fill="#1C1C1C"/>
+          <text x="0" y="-5" font-family="'Barlow Condensed',sans-serif" font-size="20" font-weight="800" fill="#1C1C1C" text-anchor="middle" letter-spacing="2">PHI</text>
+          <line x1="-16" y1="2" x2="16" y2="2" stroke="#C0392B" stroke-width="0.8" opacity="0.6"/>
+          <text x="0" y="13" font-family="'Barlow Condensed',sans-serif" font-size="7" font-weight="700" fill="#5A1A1A" text-anchor="middle" letter-spacing="2.5">FACILITIES</text>
+          <text x="0" y="24" font-family="serif" font-size="7" fill="#C0392B" text-anchor="middle">★  ★  ★</text>
+          <text x="-48" y="4" font-size="10" fill="#C0392B" text-anchor="middle" opacity="0.4">★</text>
+          <text x="48"  y="4" font-size="10" fill="#C0392B" text-anchor="middle" opacity="0.4">★</text>
+        </g>
+      </svg>
+      <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:600;letter-spacing:4px;color:rgba(192,57,43,0.6);text-transform:uppercase;margin-top:20px;">Iron</div>
+    </div>
+  </div>
+
+  <!-- Full wordmark on light + dark -->
+  <div class="sub-label">Full Wordmark — Dark Background</div>
+  <div class="logo-frame">
+    <div class="logo-dark" style="background:#1A1A1A;gap:80px;justify-content:center;">
+      <!-- Full wordmark Heritage -->
+      <svg width="300" height="72" viewBox="0 0 300 72" fill="none">
+        <g transform="translate(36,36)">
+          <circle r="30" fill="#C8834A"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(0)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(36)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(72)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(108)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(144)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(180)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(216)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(252)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(288)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#C8834A" transform="rotate(324)"/>
+          <circle r="27" fill="#2B3728"/>
+          <circle r="5" fill="#C8834A"/><circle r="3" fill="#2B3728"/>
+          <circle cx="0" cy="-13" r="2.8" fill="#111" stroke="#C8834A" stroke-width="1.2"/>
+          <circle cx="0" cy="-13" r="1.4" fill="#C8834A"/>
+          <rect x="-9.5" y="-10" width="19" height="27" rx="3.5" fill="#E8DFD0"/>
+          <rect x="-3.5" y="13" width="7" height="4.5" rx="1.5" fill="#2B3728"/>
+          <text x="0" y="-0.5" font-family="'Barlow Condensed',sans-serif" font-size="8.5" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="1">PHI</text>
+          <line x1="-7" y1="2.5" x2="7" y2="2.5" stroke="#9E6030" stroke-width="0.6" opacity="0.5"/>
+          <text x="0" y="9" font-family="'Barlow Condensed',sans-serif" font-size="3.5" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="1">FACILITIES</text>
+          <text x="0" y="16" font-family="serif" font-size="3.5" fill="#9E6030" text-anchor="middle">★ ★ ★</text>
+        </g>
+        <text x="80" y="36" font-family="'Barlow Condensed',sans-serif" font-size="36" font-weight="800" fill="#F2EDE4" letter-spacing="1">PHI</text>
+        <text x="80" y="57" font-family="'Barlow Condensed',sans-serif" font-size="14" font-weight="600" fill="#C8834A" letter-spacing="6">FACILITIES</text>
+        <line x1="80" y1="62" x2="298" y2="62" stroke="#C8834A" stroke-width="0.6" opacity="0.25"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="sub-label">Full Wordmark — Light Background</div>
+  <div class="logo-frame">
+    <div class="logo-light" style="background:#E8DFD0;gap:80px;justify-content:center;">
+      <svg width="300" height="72" viewBox="0 0 300 72" fill="none">
+        <g transform="translate(36,36)">
+          <circle r="30" fill="#2B3728"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(0)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(36)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(72)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(108)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(144)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(180)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(216)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(252)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(288)"/>
+          <rect x="-4" y="-36" width="8" height="10" rx="1.5" fill="#2B3728" transform="rotate(324)"/>
+          <circle r="27" fill="#E8DFD0"/>
+          <circle r="5" fill="#2B3728"/><circle r="3" fill="#E8DFD0"/>
+          <circle cx="0" cy="-13" r="2.8" fill="#2B3728" stroke="#C8834A" stroke-width="1.2"/>
+          <circle cx="0" cy="-13" r="1.4" fill="#C8834A"/>
+          <rect x="-9.5" y="-10" width="19" height="27" rx="3.5" fill="#FFFFFF"/>
+          <rect x="-3.5" y="13" width="7" height="4.5" rx="1.5" fill="#2B3728"/>
+          <text x="0" y="-0.5" font-family="'Barlow Condensed',sans-serif" font-size="8.5" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="1">PHI</text>
+          <line x1="-7" y1="2.5" x2="7" y2="2.5" stroke="#9E6030" stroke-width="0.6" opacity="0.5"/>
+          <text x="0" y="9" font-family="'Barlow Condensed',sans-serif" font-size="3.5" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="1">FACILITIES</text>
+          <text x="0" y="16" font-family="serif" font-size="3.5" fill="#9E6030" text-anchor="middle">★ ★ ★</text>
+        </g>
+        <text x="80" y="36" font-family="'Barlow Condensed',sans-serif" font-size="36" font-weight="800" fill="#2B3728" letter-spacing="1">PHI</text>
+        <text x="80" y="57" font-family="'Barlow Condensed',sans-serif" font-size="14" font-weight="600" fill="#9E6030" letter-spacing="6">FACILITIES</text>
+        <line x1="80" y1="62" x2="298" y2="62" stroke="#9E6030" stroke-width="0.6" opacity="0.3"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="sub-label">Mark Construction & Clear Space</div>
+  <div style="background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.05);padding:48px;display:flex;align-items:center;gap:64px;flex-wrap:wrap;">
+    <!-- Annotated mark -->
+    <svg width="240" height="240" viewBox="0 0 240 240" fill="none">
+      <g transform="translate(120,120)">
+        <circle r="90" fill="none" stroke="rgba(200,131,74,0.15)" stroke-width="1" stroke-dasharray="4,4"/>
+        <circle r="80" fill="#C8834A"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(0)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(36)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(72)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(108)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(144)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(180)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(216)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(252)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(288)"/>
+        <rect x="-10" y="-94" width="20" height="24" rx="3" fill="#C8834A" transform="rotate(324)"/>
+        <circle r="72" fill="#2B3728"/>
+        <circle r="14" fill="#C8834A"/><circle r="8" fill="#2B3728"/>
+        <circle cx="0" cy="-34" r="7" fill="#111" stroke="#C8834A" stroke-width="2.5"/>
+        <circle cx="0" cy="-34" r="3.5" fill="#C8834A"/>
+        <rect x="-24" y="-27" width="48" height="66" rx="8" fill="#E8DFD0"/>
+        <rect x="-8" y="33" width="16" height="9" rx="3" fill="#2B3728"/>
+        <text x="0" y="-6" font-family="'Barlow Condensed',sans-serif" font-size="22" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="2">PHI</text>
+        <line x1="-18" y1="2" x2="18" y2="2" stroke="#9E6030" stroke-width="1" opacity="0.5"/>
+        <text x="0" y="14" font-family="'Barlow Condensed',sans-serif" font-size="7.5" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="2.5">FACILITIES</text>
+        <text x="0" y="27" font-family="serif" font-size="8" fill="#9E6030" text-anchor="middle">★  ★  ★</text>
+      </g>
+      <!-- Clear space indicator -->
+      <rect x="20" y="20" width="200" height="200" fill="none" stroke="rgba(200,131,74,0.2)" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="120" y="15" font-family="monospace" font-size="8" fill="rgba(200,131,74,0.4)" text-anchor="middle">clear space = 1× tooth width</text>
+    </svg>
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.18em;color:rgba(200,131,74,0.5);text-transform:uppercase;margin-bottom:20px;">Anatomy</div>
+      <div style="font-size:13px;color:rgba(238,235,230,0.5);line-height:2;">
+        <span style="color:var(--copper);font-weight:500;">Gear teeth</span> — 10 teeth, square-rounded profile<br>
+        <span style="color:var(--copper);font-weight:500;">Gear face</span> — brand background color<br>
+        <span style="color:var(--copper);font-weight:500;">Center bore</span> — accent color ring, dark center<br>
+        <span style="color:var(--copper);font-weight:500;">Chain hole</span> — top of tag, accent fill<br>
+        <span style="color:var(--copper);font-weight:500;">Tag body</span> — light neutral (cream / ice / chalk)<br>
+        <span style="color:var(--copper);font-weight:500;">Tag notch</span> — bottom cutout, brand bg color<br>
+        <span style="color:var(--copper);font-weight:500;">Stamped text</span> — PHI · FACILITIES · ★★★
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CONCEPT I — HERITAGE
+     ════════════════════════════════════════════ -->
+<section class="section" id="heritage" style="background:rgba(43,55,40,0.2);border-top:1px solid rgba(200,131,74,0.15);">
+  <div class="mono-tag" style="color:rgba(200,131,74,0.65);">Colorway I</div>
+  <div class="section-headline" style="color:var(--cream);">Heritage<br><span style="color:rgba(242,237,228,0.18);font-size:52%;">Forest Green · Copper</span></div>
+  <p class="intro-p">The direct evolution from Patriot Holdings International. Forest green (#2B3728) and copper (#C8834A) are pulled directly from the original eagle mark. Existing clients recognize the palette immediately. The dog tag preserves the veteran signal; the gear replaces the eagle as the craft emblem. <strong style="color:var(--copper);">Use Heritage when continuity with PHI's established reputation is the priority.</strong></p>
+
+  <div class="sub-label">Color System</div>
+  <div class="color-strip">
+    <div class="swatch" style="background:#2B3728;color:#C8834A;"><div class="sw-name">Patriot Forest</div><div class="sw-hex">#2B3728</div></div>
+    <div class="swatch" style="background:#C8834A;color:#2B3728;"><div class="sw-name">Service Copper</div><div class="sw-hex">#C8834A</div></div>
+    <div class="swatch" style="background:#384534;color:#D9A070;"><div class="sw-name">Field Green</div><div class="sw-hex">#384534</div></div>
+    <div class="swatch" style="background:#9E6030;color:#F2EDE4;"><div class="sw-name">Aged Bronze</div><div class="sw-hex">#9E6030</div></div>
+    <div class="swatch" style="background:#F2EDE4;color:#2B3728;"><div class="sw-name">Parchment</div><div class="sw-hex">#F2EDE4</div></div>
+  </div>
+
+  <div class="sub-label">Typography</div>
+  <div class="type-block" style="background:rgba(43,55,40,0.3);">
+    <div class="type-meta">Display · Playfair Display · 900 — Headlines, section titles</div>
+    <div style="font-family:'Playfair Display',serif;font-size:48px;font-weight:900;color:var(--cream);line-height:1;letter-spacing:-1px;">PHI Facilities</div>
+    <div style="font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;color:var(--copper);letter-spacing:7px;text-transform:uppercase;margin-top:10px;">National Facilities &amp; Construction</div>
+  </div>
+  <div class="type-block" style="background:rgba(43,55,40,0.3);">
+    <div class="type-meta">Body · DM Sans · 400 — Running copy, proposals, web</div>
+    <div style="font-size:15px;color:rgba(238,235,230,0.65);line-height:1.9;">PHI Facilities delivers end-to-end facilities maintenance and construction management for commercial, institutional, and government clients across the United States. Veteran-led, operationally disciplined, built to serve.</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(200,131,74,0.55);letter-spacing:0.1em;margin-top:14px;">admin@phifacilities.com · phifacilities.com</div>
+  </div>
+
+  <div class="sub-label">Usage</div>
+  <div class="usage-pair">
+    <div class="usage-card">
+      <div class="pill pill-do">Do</div>
+      <div class="usage-text">Use Patriot Forest as the dominant background on all primary materials. Service Copper is reserved for the gear/tag mark, rule lines, and key CTA elements only. Playfair Display for all display headlines. The gear mark always appears with its full tag; never use the gear alone without the dog tag.</div>
+    </div>
+    <div class="usage-card">
+      <div class="pill pill-dont">Don't</div>
+      <div class="usage-text">Don't place the mark on surfaces lighter than Parchment — the gear teeth disappear. Don't use copper as a large fill color on documents; it reads decorative. Never abbreviate "FACILITIES" on the tag or remove the three-star row. Don't apply italic Playfair to signage — serif italic is for marketing copy only.</div>
+    </div>
+  </div>
+
+  <div class="sub-label">Applications</div>
+  <div class="app-pair">
+    <svg width="100%" viewBox="0 0 460 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="290" fill="#1A1A1A"/>
+      <text x="230" y="20" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.22)" text-anchor="middle" letter-spacing="2">BUSINESS CARD · 3.5 × 2 IN</text>
+      <!-- Card front -->
+      <rect x="20" y="30" width="196" height="124" fill="#2B3728"/>
+      <rect x="20" y="30" width="196" height="3" fill="#C8834A"/>
+      <!-- mini mark -->
+      <g transform="translate(50,68)">
+        <circle r="20" fill="#C8834A"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(0)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(45)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(90)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(135)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(180)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(225)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(270)"/>
+        <rect x="-2.5" y="-24" width="5" height="7" rx="1" fill="#C8834A" transform="rotate(315)"/>
+        <circle r="18" fill="#2B3728"/>
+        <circle r="3.5" fill="#C8834A"/><circle r="2" fill="#2B3728"/>
+        <circle cx="0" cy="-9" r="2" fill="#111" stroke="#C8834A" stroke-width="1"/>
+        <circle cx="0" cy="-9" r="1" fill="#C8834A"/>
+        <rect x="-6.5" y="-7" width="13" height="18" rx="2.5" fill="#E8DFD0"/>
+        <rect x="-2.5" y="8" width="5" height="3" rx="1" fill="#2B3728"/>
+        <text x="0" y="0" font-family="'Barlow Condensed',sans-serif" font-size="6" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="0.5">PHI</text>
+        <text x="0" y="6.5" font-family="'Barlow Condensed',sans-serif" font-size="2.8" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="0.8">FACILITIES</text>
+        <text x="0" y="11.5" font-family="serif" font-size="3" fill="#9E6030" text-anchor="middle">★★★</text>
+      </g>
+      <text x="80" y="58" font-family="'Barlow Condensed',sans-serif" font-size="13" font-weight="700" fill="#F2EDE4" letter-spacing="0.5">PHI</text>
+      <text x="80" y="69" font-family="'Barlow Condensed',sans-serif" font-size="6" fill="#C8834A" letter-spacing="2">FACILITIES</text>
+      <line x1="20" y1="100" x2="216" y2="100" stroke="#C8834A" stroke-width="0.5" opacity="0.25"/>
+      <text x="32" y="113" font-family="'Playfair Display',serif" font-size="10" font-weight="700" fill="#F2EDE4">James Hartwell</text>
+      <text x="32" y="124" font-family="'DM Sans',sans-serif" font-size="7.5" fill="rgba(242,237,228,0.45)">Operations Director</text>
+      <text x="32" y="143" font-family="'IBM Plex Mono',monospace" font-size="6.5" fill="rgba(200,131,74,0.7)">j.hartwell@phifacilities.com</text>
+      <!-- Card back -->
+      <rect x="244" y="30" width="196" height="124" fill="#F2EDE4"/>
+      <rect x="244" y="30" width="196" height="3" fill="#2B3728"/>
+      <rect x="244" y="151" width="196" height="3" fill="#2B3728"/>
+      <g transform="translate(342,92)" opacity="0.1">
+        <circle r="44" fill="#2B3728"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(0)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(36)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(72)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(108)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(144)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(180)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(216)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(252)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(288)"/>
+        <rect x="-6" y="-52" width="12" height="15" rx="2" fill="#2B3728" transform="rotate(324)"/>
+      </g>
+      <text x="342" y="86" font-family="'Cormorant Garamond',serif" font-size="8" font-style="italic" fill="#2B3728" text-anchor="middle" opacity="0.6">Built to Serve.</text>
+      <text x="342" y="100" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#9E6030" text-anchor="middle" letter-spacing="1">phifacilities.com</text>
+      <text x="230" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.18)" text-anchor="middle">Business Card · Heritage Colorway</text>
+    </svg>
+
+    <svg width="100%" viewBox="0 0 460 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="290" fill="#1A1A1A"/>
+      <text x="230" y="20" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.22)" text-anchor="middle" letter-spacing="2">EMAIL SIGNATURE</text>
+      <rect x="20" y="30" width="420" height="220" rx="2" fill="#FAFAF7"/>
+      <rect x="20" y="30" width="3" height="220" fill="#C8834A"/>
+      <g transform="translate(55,65)">
+        <circle r="16" fill="#C8834A"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(0)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(45)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(90)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(135)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(180)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(225)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(270)"/>
+        <rect x="-2" y="-19" width="4" height="6" rx="1" fill="#C8834A" transform="rotate(315)"/>
+        <circle r="14.5" fill="#2B3728"/>
+        <circle r="3" fill="#C8834A"/><circle r="1.8" fill="#2B3728"/>
+        <circle cx="0" cy="-7.5" r="1.6" fill="#111" stroke="#C8834A" stroke-width="0.8"/>
+        <circle cx="0" cy="-7.5" r="0.8" fill="#C8834A"/>
+        <rect x="-5.5" y="-6" width="11" height="15" rx="2" fill="#E8DFD0"/>
+        <rect x="-2" y="7" width="4" height="2.5" rx="1" fill="#2B3728"/>
+        <text x="0" y="1" font-family="'Barlow Condensed',sans-serif" font-size="5" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="0.5">PHI</text>
+        <text x="0" y="5.5" font-family="'Barlow Condensed',sans-serif" font-size="2.3" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="0.7">FACILITIES</text>
+        <text x="0" y="9.5" font-family="serif" font-size="2.5" fill="#9E6030" text-anchor="middle">★★★</text>
+      </g>
+      <text x="80" y="57" font-family="'Barlow Condensed',sans-serif" font-size="11" font-weight="700" fill="#2B3728" letter-spacing="0.3">PHI</text>
+      <text x="80" y="67" font-family="'Barlow Condensed',sans-serif" font-size="5.5" fill="#9E6030" letter-spacing="2">FACILITIES</text>
+      <text x="38" y="102" font-family="'Playfair Display',serif" font-size="13" font-weight="700" fill="#2B3728">Sarah Mitchell</text>
+      <text x="38" y="116" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#384534">Senior Project Manager — PHI Facilities</text>
+      <line x1="38" y1="130" x2="280" y2="130" stroke="#2B3728" stroke-width="0.4" opacity="0.15"/>
+      <text x="38" y="146" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#9E6030">s.mitchell@phifacilities.com</text>
+      <text x="38" y="160" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#384534">+1 (800) PHI-XXXX</text>
+      <text x="38" y="174" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#384534">phifacilities.com</text>
+      <line x1="38" y1="190" x2="280" y2="190" stroke="#2B3728" stroke-width="0.4" opacity="0.1"/>
+      <text x="38" y="210" font-family="'DM Sans',sans-serif" font-size="8" fill="rgba(43,55,40,0.35)">PHI Facilities is a veteran-led national facilities maintenance and construction firm.</text>
+      <text x="230" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.18)" text-anchor="middle">Email Signature · Heritage Colorway</text>
+    </svg>
+  </div>
+
+  <div class="sub-label">Brand Voice</div>
+  <div class="voice-trio">
+    <div class="voice-card" style="background:rgba(43,55,40,0.35);">
+      <div class="voice-word" style="color:var(--copper);">Steadfast</div>
+      <div class="voice-quote">"PHI Facilities shows up on day one and year ten. Service is not a campaign; it's a culture."</div>
+    </div>
+    <div class="voice-card" style="background:rgba(43,55,40,0.35);">
+      <div class="voice-word" style="color:var(--copper);">Craftsman</div>
+      <div class="voice-quote">"We do not cut corners. Every repair is a reflection of the standard we hold ourselves to."</div>
+    </div>
+    <div class="voice-card" style="background:rgba(43,55,40,0.35);">
+      <div class="voice-word" style="color:var(--copper);">Servant</div>
+      <div class="voice-quote">"Veteran-led means mission-first. Your facility is our post. We maintain it with the same discipline we were trained on."</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CONCEPT II — COMMAND
+     ════════════════════════════════════════════ -->
+<section class="section" id="command" style="background:rgba(14,28,47,0.25);border-top:1px solid rgba(191,160,82,0.15);">
+  <div class="mono-tag" style="color:rgba(191,160,82,0.65);">Colorway II</div>
+  <div class="section-headline" style="color:var(--cream);">Command<br><span style="color:rgba(242,237,228,0.18);font-size:52%;">Navy · Gold</span></div>
+  <p class="intro-p">A fresh palette that steps away from the holding company's forest green while retaining the veteran authority. Navy and gold is the language of service branches, military insignia, and institutional credibility. <strong style="color:var(--gold);">Use Command for federal contracts, large commercial accounts, and formal proposal materials.</strong></p>
+
+  <div class="sub-label">Color System</div>
+  <div class="color-strip">
+    <div class="swatch" style="background:#0E1C2F;color:#BFA052;"><div class="sw-name">Command Navy</div><div class="sw-hex">#0E1C2F</div></div>
+    <div class="swatch" style="background:#BFA052;color:#0E1C2F;"><div class="sw-name">Insignia Gold</div><div class="sw-hex">#BFA052</div></div>
+    <div class="swatch" style="background:#1A2D44;color:#D4B96A;"><div class="sw-name">Midnight</div><div class="sw-hex">#1A2D44</div></div>
+    <div class="swatch" style="background:#8C9BAB;color:#0E1C2F;"><div class="sw-name">Silver Steel</div><div class="sw-hex">#8C9BAB</div></div>
+    <div class="swatch" style="background:#E8EEF4;color:#0E1C2F;"><div class="sw-name">Ice White</div><div class="sw-hex">#E8EEF4</div></div>
+  </div>
+
+  <div class="sub-label">Typography</div>
+  <div class="type-block" style="background:rgba(14,28,47,0.4);">
+    <div class="type-meta">Display · Barlow Condensed · 800 — Headlines, proposals, signage</div>
+    <div style="font-family:'Barlow Condensed',sans-serif;font-size:52px;font-weight:800;color:var(--cream);line-height:1;letter-spacing:-0.5px;">PHI Facilities</div>
+    <div style="font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:400;color:var(--gold);letter-spacing:7px;text-transform:uppercase;margin-top:10px;">National Facilities &amp; Construction</div>
+  </div>
+  <div class="type-block" style="background:rgba(14,28,47,0.4);">
+    <div class="type-meta">Body · Lexend · 300 / 400 — Running copy</div>
+    <div style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:300;color:rgba(238,235,230,0.65);line-height:1.9;">PHI Facilities provides precision-grade maintenance and construction operations for clients across the United States. Veteran-led, operationally disciplined, and built to serve the institutions and communities that depend on us.</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(191,160,82,0.55);letter-spacing:0.1em;margin-top:14px;">admin@phifacilities.com · phifacilities.com</div>
+  </div>
+
+  <div class="sub-label">Usage</div>
+  <div class="usage-pair">
+    <div class="usage-card">
+      <div class="pill pill-do">Do</div>
+      <div class="usage-text">Navy is the dominant field color for all documents and presentations. Insignia Gold appears only in the mark, rule lines, key figures, and CTA buttons. Use Barlow Condensed 800 for all headlines — it projects authority at scale. The ice-white tag interior reproduces cleanly in both print and digital.</div>
+    </div>
+    <div class="usage-card">
+      <div class="pill pill-dont">Don't</div>
+      <div class="usage-text">Don't mix Command navy with Heritage green — the two colorways must never appear together in the same document. Avoid Insignia Gold as a large background fill; it reads as decorative. Don't reduce the gear mark below 48px diameter — the tag text becomes illegible. Never use Lexend for display headlines.</div>
+    </div>
+  </div>
+
+  <div class="sub-label">Applications</div>
+  <div class="app-pair">
+    <!-- Proposal cover -->
+    <svg width="100%" viewBox="0 0 460 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="290" fill="#111111"/>
+      <text x="230" y="20" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.22)" text-anchor="middle" letter-spacing="2">PROPOSAL COVER · COMMAND COLORWAY</text>
+      <rect x="60" y="30" width="340" height="230" fill="#0E1C2F"/>
+      <rect x="60" y="30" width="340" height="4" fill="#BFA052"/>
+      <!-- watermark -->
+      <g transform="translate(230,145)" opacity="0.07">
+        <circle r="70" fill="#BFA052"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(0)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(36)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(72)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(108)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(144)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(180)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(216)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(252)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(288)"/>
+        <rect x="-8" y="-82" width="16" height="20" rx="2.5" fill="#BFA052" transform="rotate(324)"/>
+        <circle r="62" fill="#BFA052"/>
+      </g>
+      <!-- logo at top -->
+      <g transform="translate(230,78)">
+        <circle r="26" fill="#BFA052"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(0)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(36)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(72)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(108)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(144)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(180)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(216)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(252)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(288)"/>
+        <rect x="-3" y="-31" width="6" height="8" rx="1.2" fill="#BFA052" transform="rotate(324)"/>
+        <circle r="23" fill="#0E1C2F"/>
+        <circle r="4.5" fill="#BFA052"/><circle r="2.5" fill="#0E1C2F"/>
+        <circle cx="0" cy="-11" r="2" fill="#070E18" stroke="#BFA052" stroke-width="1"/>
+        <circle cx="0" cy="-11" r="1" fill="#BFA052"/>
+        <rect x="-8" y="-9" width="16" height="22" rx="3" fill="#E8EEF4"/>
+        <rect x="-3" y="11" width="6" height="3.5" rx="1" fill="#0E1C2F"/>
+        <text x="0" y="-0.5" font-family="'Barlow Condensed',sans-serif" font-size="7" font-weight="800" fill="#0E1C2F" text-anchor="middle" letter-spacing="0.8">PHI</text>
+        <line x1="-6" y1="2" x2="6" y2="2" stroke="#BFA052" stroke-width="0.5" opacity="0.6"/>
+        <text x="0" y="7.5" font-family="'Barlow Condensed',sans-serif" font-size="3" font-weight="700" fill="#1A3A6B" text-anchor="middle" letter-spacing="0.8">FACILITIES</text>
+        <text x="0" y="13" font-family="serif" font-size="3" fill="#BFA052" text-anchor="middle">★★★</text>
+      </g>
+      <text x="230" y="126" font-family="'Barlow Condensed',sans-serif" font-size="20" font-weight="800" fill="#F2EDE4" text-anchor="middle" letter-spacing="1">PHI FACILITIES</text>
+      <text x="230" y="142" font-family="'Barlow Condensed',sans-serif" font-size="9" font-weight="400" fill="#BFA052" text-anchor="middle" letter-spacing="4">FACILITIES MAINTENANCE PROPOSAL</text>
+      <line x1="120" y1="150" x2="340" y2="150" stroke="#BFA052" stroke-width="0.5" opacity="0.35"/>
+      <text x="230" y="168" font-family="'Lexend',sans-serif" font-size="9" font-weight="300" fill="rgba(242,237,228,0.35)" text-anchor="middle">Prepared for: [Client Name] · January 2026</text>
+      <rect x="60" y="248" width="340" height="2" fill="#BFA052" opacity="0.35"/>
+      <text x="230" y="262" font-family="'IBM Plex Mono',monospace" font-size="7" fill="rgba(191,160,82,0.4)" text-anchor="middle" letter-spacing="1">phifacilities.com</text>
+      <text x="230" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.18)" text-anchor="middle">Proposal Cover · Command Colorway</text>
+    </svg>
+
+    <!-- Vehicle -->
+    <svg width="100%" viewBox="0 0 460 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="290" fill="#111111"/>
+      <text x="230" y="20" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.22)" text-anchor="middle" letter-spacing="2">VEHICLE DOOR DECAL · COMMAND</text>
+      <rect x="30" y="70" width="400" height="160" rx="14" fill="#1A2D44"/>
+      <rect x="30" y="70" width="400" height="4" fill="#BFA052"/>
+      <circle cx="120" cy="232" r="26" fill="#0A1520"/><circle cx="120" cy="232" r="17" fill="#1A2D44"/>
+      <circle cx="340" cy="232" r="26" fill="#0A1520"/><circle cx="340" cy="232" r="17" fill="#1A2D44"/>
+      <rect x="330" y="88" width="90" height="76" rx="6" fill="#0E1C2F" opacity="0.6"/>
+      <!-- decal -->
+      <g transform="translate(175,152)">
+        <circle r="44" fill="#BFA052"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(0)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(36)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(72)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(108)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(144)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(180)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(216)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(252)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(288)"/>
+        <rect x="-5.5" y="-52" width="11" height="14" rx="2" fill="#BFA052" transform="rotate(324)"/>
+        <circle r="39" fill="#0E1C2F"/>
+        <circle r="8" fill="#BFA052"/><circle r="4.5" fill="#0E1C2F"/>
+        <circle cx="0" cy="-20" r="4" fill="#070E18" stroke="#BFA052" stroke-width="1.5"/>
+        <circle cx="0" cy="-20" r="2" fill="#BFA052"/>
+        <rect x="-14" y="-16" width="28" height="40" rx="5" fill="#E8EEF4"/>
+        <rect x="-5" y="21" width="10" height="6" rx="2" fill="#0E1C2F"/>
+        <text x="0" y="-3" font-family="'Barlow Condensed',sans-serif" font-size="12" font-weight="800" fill="#0E1C2F" text-anchor="middle" letter-spacing="1.5">PHI</text>
+        <line x1="-10" y1="2" x2="10" y2="2" stroke="#BFA052" stroke-width="0.7" opacity="0.6"/>
+        <text x="0" y="10" font-family="'Barlow Condensed',sans-serif" font-size="4.5" font-weight="700" fill="#1A3A6B" text-anchor="middle" letter-spacing="1.5">FACILITIES</text>
+        <text x="0" y="18" font-family="serif" font-size="5" fill="#BFA052" text-anchor="middle">★  ★  ★</text>
+      </g>
+      <text x="240" y="140" font-family="'Barlow Condensed',sans-serif" font-size="22" font-weight="800" fill="#F2EDE4" letter-spacing="-0.3">PHI FACILITIES</text>
+      <text x="240" y="157" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="rgba(191,160,82,0.55)" letter-spacing="1">phifacilities.com</text>
+      <text x="230" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.18)" text-anchor="middle">Vehicle Decal · Command Colorway</text>
+    </svg>
+  </div>
+
+  <div class="sub-label">Brand Voice</div>
+  <div class="voice-trio">
+    <div class="voice-card" style="background:rgba(14,28,47,0.5);">
+      <div class="voice-word" style="color:var(--gold);">Disciplined</div>
+      <div class="voice-quote">"We run our operations the way we ran our units — with a standard operating procedure for everything and accountability at every level."</div>
+    </div>
+    <div class="voice-card" style="background:rgba(14,28,47,0.5);">
+      <div class="voice-word" style="color:var(--gold);">Reliable</div>
+      <div class="voice-quote">"PHI Facilities is not a vendor. We are a partner embedded in your facility's long-term success."</div>
+    </div>
+    <div class="voice-card" style="background:rgba(14,28,47,0.5);">
+      <div class="voice-word" style="color:var(--gold);">Institutional</div>
+      <div class="voice-quote">"When the work has to be right the first time, you call PHI Facilities. Our clients don't have time for rework."</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CONCEPT III — IRON
+     ════════════════════════════════════════════ -->
+<section class="section" id="iron" style="background:rgba(28,28,28,0.4);border-top:1px solid rgba(192,57,43,0.18);">
+  <div class="mono-tag" style="color:rgba(192,57,43,0.7);">Colorway III</div>
+  <div class="section-headline" style="color:var(--cream);">Iron<br><span style="color:rgba(242,237,228,0.18);font-size:52%;">Charcoal · Ember Red</span></div>
+  <p class="intro-p">Built for the job site first. Charcoal-black and ember red create maximum contrast for large-format applications — site hoarding, vehicle wraps, hard hats, and field gear. <strong style="color:var(--ember);">Use Iron for construction-heavy operations, field-facing brand presence, and digital/social platforms.</strong> The boldest break from the PHI legacy, yet the most legible at distance.</p>
+
+  <div class="sub-label">Color System</div>
+  <div class="color-strip">
+    <div class="swatch" style="background:#1C1C1C;color:#C0392B;"><div class="sw-name">Iron Black</div><div class="sw-hex">#1C1C1C</div></div>
+    <div class="swatch" style="background:#C0392B;color:#F0EDEA;"><div class="sw-name">Ember Red</div><div class="sw-hex">#C0392B</div></div>
+    <div class="swatch" style="background:#2A2A2A;color:#D9534F;"><div class="sw-name">Forge</div><div class="sw-hex">#2A2A2A</div></div>
+    <div class="swatch" style="background:#607080;color:#F0EDEA;"><div class="sw-name">Cold Steel</div><div class="sw-hex">#607080</div></div>
+    <div class="swatch" style="background:#F0EDEA;color:#1C1C1C;"><div class="sw-name">Chalk</div><div class="sw-hex">#F0EDEA</div></div>
+  </div>
+
+  <div class="sub-label">Typography</div>
+  <div class="type-block" style="background:rgba(0,0,0,0.5);">
+    <div class="type-meta">Display · Barlow Condensed · 800 — Headlines, site signage, field applications</div>
+    <div style="font-family:'Barlow Condensed',sans-serif;font-size:56px;font-weight:800;color:#F0EDEA;line-height:1;letter-spacing:1px;">PHI Facilities</div>
+    <div style="font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:600;color:var(--ember);letter-spacing:7px;text-transform:uppercase;margin-top:8px;">National Facilities &amp; Construction</div>
+  </div>
+  <div class="type-block" style="background:rgba(0,0,0,0.5);">
+    <div class="type-meta">Body · Lexend · 300 — Running copy, proposals</div>
+    <div style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:300;color:rgba(238,235,230,0.65);line-height:1.9;">PHI Facilities is a veteran-led national contractor specializing in commercial and institutional facilities maintenance and construction — deploying trained field teams with military-grade operational discipline across every region of the United States.</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(192,57,43,0.6);letter-spacing:0.1em;margin-top:14px;">admin@phifacilities.com · phifacilities.com</div>
+  </div>
+
+  <div class="sub-label">Usage</div>
+  <div class="usage-pair">
+    <div class="usage-card">
+      <div class="pill pill-do">Do</div>
+      <div class="usage-text">The gear mark at large scale is this colorway's superpower — it reads at 100ft on site hoarding. Ember Red on Iron Black is the only color combination for primary signage. The chalk-colored tag interior gives the mark a stamped-metal quality that suits PPE and hard hats. Use Barlow Condensed 800 at all display sizes.</div>
+    </div>
+    <div class="usage-card">
+      <div class="pill pill-dont">Don't</div>
+      <div class="usage-text">Don't use Ember Red on anything larger than the gear mark without black surrounding it — it reads as a safety alert. The dog tag interior must always be Chalk (#F0EDEA), never white or cream from the other colorways. Don't scale the mark below 48px — the tag text disappears. Never run Iron alongside Heritage or Command materials.</div>
+    </div>
+  </div>
+
+  <div class="sub-label">Applications</div>
+  <div class="app-pair">
+    <!-- Site hoarding -->
+    <svg width="100%" viewBox="0 0 460 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="290" fill="#111111"/>
+      <text x="230" y="20" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.22)" text-anchor="middle" letter-spacing="2">SITE HOARDING BANNER · IRON</text>
+      <rect x="20" y="30" width="420" height="200" fill="#1C1C1C"/>
+      <rect x="20" y="30" width="420" height="5" fill="#C0392B"/>
+      <line x1="160" y1="35" x2="160" y2="230" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+      <line x1="300" y1="35" x2="300" y2="230" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+      <g transform="translate(88,132)">
+        <circle r="56" fill="#C0392B"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(0)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(36)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(72)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(108)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(144)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(180)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(216)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(252)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(288)"/>
+        <rect x="-7" y="-66" width="14" height="18" rx="2.5" fill="#C0392B" transform="rotate(324)"/>
+        <circle r="50" fill="#1C1C1C"/>
+        <circle r="10" fill="#C0392B"/><circle r="6" fill="#1C1C1C"/>
+        <circle cx="0" cy="-25" r="5" fill="#0A0A0A" stroke="#C0392B" stroke-width="2"/>
+        <circle cx="0" cy="-25" r="2.5" fill="#C0392B"/>
+        <rect x="-18" y="-20" width="36" height="50" rx="6" fill="#F0EDEA"/>
+        <rect x="-6" y="26" width="12" height="7" rx="2.5" fill="#1C1C1C"/>
+        <text x="0" y="-5" font-family="'Barlow Condensed',sans-serif" font-size="16" font-weight="800" fill="#1C1C1C" text-anchor="middle" letter-spacing="1.5">PHI</text>
+        <line x1="-13" y1="1" x2="13" y2="1" stroke="#C0392B" stroke-width="0.8" opacity="0.6"/>
+        <text x="0" y="11" font-family="'Barlow Condensed',sans-serif" font-size="5.5" font-weight="700" fill="#5A1A1A" text-anchor="middle" letter-spacing="2">FACILITIES</text>
+        <text x="0" y="21" font-family="serif" font-size="5.5" fill="#C0392B" text-anchor="middle">★  ★  ★</text>
+      </g>
+      <text x="200" y="104" font-family="'Barlow Condensed',sans-serif" font-size="38" font-weight="800" fill="#F0EDEA" letter-spacing="1">PHI FACILITIES</text>
+      <text x="200" y="127" font-family="'Barlow Condensed',sans-serif" font-size="11" font-weight="600" fill="#C0392B" letter-spacing="4">FACILITIES &amp; CONSTRUCTION</text>
+      <line x1="200" y1="135" x2="420" y2="135" stroke="#C0392B" stroke-width="0.6" opacity="0.35"/>
+      <text x="200" y="152" font-family="'Lexend',sans-serif" font-size="9" font-weight="300" fill="rgba(240,237,234,0.35)">LICENSED · BONDED · VETERAN-LED</text>
+      <text x="200" y="168" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(192,57,43,0.55)" letter-spacing="1">phifacilities.com</text>
+      <line x1="20" y1="218" x2="440" y2="218" stroke="#C0392B" stroke-width="0.5" opacity="0.2"/>
+      <text x="230" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.18)" text-anchor="middle">Site Hoarding · Iron Colorway</text>
+    </svg>
+
+    <!-- Hard hat + vest -->
+    <svg width="100%" viewBox="0 0 460 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="290" fill="#111111"/>
+      <text x="230" y="20" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.22)" text-anchor="middle" letter-spacing="2">FIELD PPE — HARD HAT &amp; SAFETY VEST</text>
+      <!-- Hard hat red -->
+      <path d="M80 190 Q98 112 180 102 Q262 112 280 190 L280 208 Q280 220 268 220 L92 220 Q80 220 80 208Z" fill="#C0392B"/>
+      <path d="M64 206 Q64 222 82 222 L278 222 Q296 222 296 206 L296 200 Q296 188 278 188 L82 188 Q64 188 64 200Z" fill="#922B1E"/>
+      <path d="M60 200 Q60 214 78 214 L282 214 Q300 214 300 200" stroke="#7B241C" stroke-width="1.5" fill="none"/>
+      <!-- Decal on hat -->
+      <rect x="136" y="134" width="88" height="52" rx="2" fill="rgba(28,28,28,0.9)"/>
+      <g transform="translate(164,160)">
+        <circle r="18" fill="#C0392B"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(0)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(45)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(90)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(135)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(180)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(225)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(270)"/>
+        <rect x="-2.5" y="-22" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(315)"/>
+        <circle r="16" fill="#1C1C1C"/>
+        <circle r="3.5" fill="#C0392B"/><circle r="2" fill="#1C1C1C"/>
+        <circle cx="0" cy="-8" r="1.8" fill="#0A0A0A" stroke="#C0392B" stroke-width="0.8"/>
+        <circle cx="0" cy="-8" r="0.9" fill="#C0392B"/>
+        <rect x="-6" y="-6.5" width="12" height="16.5" rx="2" fill="#F0EDEA"/>
+        <rect x="-2.2" y="8" width="4.5" height="3" rx="1" fill="#1C1C1C"/>
+        <text x="0" y="0.5" font-family="'Barlow Condensed',sans-serif" font-size="5.5" font-weight="800" fill="#1C1C1C" text-anchor="middle" letter-spacing="0.5">PHI</text>
+        <line x1="-4.5" y1="2.5" x2="4.5" y2="2.5" stroke="#C0392B" stroke-width="0.5" opacity="0.6"/>
+        <text x="0" y="6.5" font-family="'Barlow Condensed',sans-serif" font-size="2.5" font-weight="700" fill="#5A1A1A" text-anchor="middle" letter-spacing="0.8">FACILITIES</text>
+        <text x="0" y="11" font-family="serif" font-size="2.8" fill="#C0392B" text-anchor="middle">★★★</text>
+      </g>
+      <text x="196" y="150" font-family="'Barlow Condensed',sans-serif" font-size="11" font-weight="800" fill="#F0EDEA" letter-spacing="0.5">PHI</text>
+      <text x="196" y="161" font-family="'Barlow Condensed',sans-serif" font-size="5.5" font-weight="600" fill="#C0392B" letter-spacing="2">FACILITIES</text>
+      <!-- Safety vest -->
+      <path d="M330 110 L330 240 L420 240 L420 110 L400 90 L350 90Z" fill="#F5A623"/>
+      <rect x="330" y="168" width="90" height="9" fill="rgba(255,255,255,0.45)"/>
+      <rect x="330" y="197" width="90" height="9" fill="rgba(255,255,255,0.45)"/>
+      <rect x="348" y="105" width="54" height="52" rx="2" fill="rgba(28,28,28,0.88)"/>
+      <g transform="translate(375,132)">
+        <circle r="17" fill="#C0392B"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(0)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(45)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(90)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(135)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(180)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(225)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(270)"/>
+        <rect x="-2.5" y="-21" width="5" height="7" rx="1" fill="#C0392B" transform="rotate(315)"/>
+        <circle r="15" fill="#1C1C1C"/>
+        <circle r="3" fill="#C0392B"/><circle r="1.8" fill="#1C1C1C"/>
+        <circle cx="0" cy="-7.5" r="1.7" fill="#0A0A0A" stroke="#C0392B" stroke-width="0.8"/>
+        <circle cx="0" cy="-7.5" r="0.85" fill="#C0392B"/>
+        <rect x="-5.5" y="-6" width="11" height="15.5" rx="2" fill="#F0EDEA"/>
+        <rect x="-2" y="7.5" width="4" height="2.5" rx="1" fill="#1C1C1C"/>
+        <text x="0" y="0.5" font-family="'Barlow Condensed',sans-serif" font-size="5" font-weight="800" fill="#1C1C1C" text-anchor="middle" letter-spacing="0.5">PHI</text>
+        <line x1="-4" y1="2.5" x2="4" y2="2.5" stroke="#C0392B" stroke-width="0.5" opacity="0.6"/>
+        <text x="0" y="6.5" font-family="'Barlow Condensed',sans-serif" font-size="2.2" font-weight="700" fill="#5A1A1A" text-anchor="middle" letter-spacing="0.8">FACILITIES</text>
+        <text x="0" y="10.5" font-family="serif" font-size="2.5" fill="#C0392B" text-anchor="middle">★★★</text>
+      </g>
+      <text x="230" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="rgba(255,255,255,0.18)" text-anchor="middle">Field PPE · Iron Colorway</text>
+    </svg>
+  </div>
+
+  <div class="sub-label">Brand Voice</div>
+  <div class="voice-trio">
+    <div class="voice-card" style="background:rgba(28,28,28,0.7);">
+      <div class="voice-word" style="color:var(--ember);">Tough</div>
+      <div class="voice-quote">"PHI Facilities works in environments other contractors won't touch — tight timelines, complex sites, high-stakes clients."</div>
+    </div>
+    <div class="voice-card" style="background:rgba(28,28,28,0.7);">
+      <div class="voice-word" style="color:var(--ember);">Proven</div>
+      <div class="voice-quote">"We've earned every contract the same way — by finishing the last one better than promised. No shortcuts. No asterisks."</div>
+    </div>
+    <div class="voice-card" style="background:rgba(28,28,28,0.7);">
+      <div class="voice-word" style="color:var(--ember);">American</div>
+      <div class="voice-quote">"Veteran-led, union-compatible, licensed in every state we operate. PHI Facilities is built in America, for American facilities."</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     DECISION GUIDE
+     ════════════════════════════════════════════ -->
+<section class="section" id="decision" style="border-top:1px solid rgba(255,255,255,0.05);">
+  <div class="mono-tag" style="color:rgba(238,235,230,0.25);">Decision Guide</div>
+  <div class="section-headline" style="color:var(--cream);">Which Colorway<br>When?</div>
+  <div class="decision-trio">
+    <div class="d-card" style="background:rgba(43,55,40,0.22);border-top-color:#C8834A;">
+      <div class="d-title" style="color:var(--copper);">Heritage</div>
+      <p class="d-body">The most continuous evolution from Patriot Holdings International. Existing clients recognize the palette on sight. Lowest rebrand risk — everything changes except the colors. Use Heritage for executive stationery, client-facing proposals, and any context where PHI's existing reputation is an asset.</p>
+      <div class="d-tag" style="color:rgba(200,131,74,0.5);">Best for: Government · Legacy accounts · Institutional clients</div>
+    </div>
+    <div class="d-card" style="background:rgba(14,28,47,0.28);border-top-color:#BFA052;">
+      <div class="d-title" style="color:var(--gold);">Command</div>
+      <p class="d-body">A deliberate step up in institutional weight. Navy and gold signals federal-grade reliability — the language of service branches and national organizations. Use Command for RFP submissions, large commercial pitches, and any context where authority and scale need to read immediately.</p>
+      <div class="d-tag" style="color:rgba(191,160,82,0.5);">Best for: Federal contracts · Large commercial · Procurement</div>
+    </div>
+    <div class="d-card" style="background:rgba(28,28,28,0.45);border-top-color:#C0392B;">
+      <div class="d-title" style="color:var(--ember);">Iron</div>
+      <p class="d-card">Maximum impact at distance. Built for the physical world — hoarding, vehicles, hard hats, vests. If a client is going to see the PHI Facilities name on a job site before they see it in a proposal, Iron is the right face. Also performs strongest in social media and digital recruiting.</p>
+      <div class="d-tag" style="color:rgba(192,57,43,0.5);">Best for: Construction sites · Field ops · Digital / social</div>
+    </div>
+  </div>
+
+  <div style="margin-top:48px;padding:44px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.05);">
+    <div style="font-family:'Cormorant Garamond',serif;font-size:12px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:rgba(238,235,230,0.25);margin-bottom:18px;">Hybrid Deployment</div>
+    <p style="font-size:15px;color:rgba(238,235,230,0.48);line-height:1.88;max-width:740px;">PHI Facilities may run all three colorways simultaneously by department: <span style="color:var(--copper);font-weight:500;">Heritage</span> for the executive and client relations layer, <span style="color:var(--gold);font-weight:500;">Command</span> for business development and proposals, and <span style="color:var(--ember);font-weight:500;">Iron</span> for operations and field presence. The shared mark unifies all three — they read as one organization regardless of which color a client encounters first.</p>
+  </div>
+
+  <!-- FINAL MARK SHOWCASE all three -->
+  <div style="margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;">
+    <div style="background:#2B3728;padding:48px;display:flex;flex-direction:column;align-items:center;">
+      <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+        <g transform="translate(60,60)">
+          <circle r="50" fill="#C8834A"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(0)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(36)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(72)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(108)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(144)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(180)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(216)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(252)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(288)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C8834A" transform="rotate(324)"/>
+          <circle r="45" fill="#2B3728"/>
+          <circle r="9" fill="#C8834A"/><circle r="5" fill="#2B3728"/>
+          <circle cx="0" cy="-22" r="4" fill="#111" stroke="#C8834A" stroke-width="1.5"/>
+          <circle cx="0" cy="-22" r="2" fill="#C8834A"/>
+          <rect x="-15" y="-18" width="30" height="42" rx="5.5" fill="#E8DFD0"/>
+          <rect x="-5" y="20" width="10" height="6" rx="2" fill="#2B3728"/>
+          <text x="0" y="-3" font-family="'Barlow Condensed',sans-serif" font-size="14" font-weight="800" fill="#2B3728" text-anchor="middle" letter-spacing="1.5">PHI</text>
+          <line x1="-11" y1="2" x2="11" y2="2" stroke="#9E6030" stroke-width="0.7" opacity="0.5"/>
+          <text x="0" y="11" font-family="'Barlow Condensed',sans-serif" font-size="4.5" font-weight="700" fill="#6B4020" text-anchor="middle" letter-spacing="1.5">FACILITIES</text>
+          <text x="0" y="19" font-family="serif" font-size="5" fill="#9E6030" text-anchor="middle">★  ★  ★</text>
+        </g>
+      </svg>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(200,131,74,0.55);text-transform:uppercase;margin-top:16px;">Heritage</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;color:rgba(242,237,228,0.2);margin-top:4px;">#2B3728 · #C8834A</div>
+    </div>
+    <div style="background:#0E1C2F;padding:48px;display:flex;flex-direction:column;align-items:center;">
+      <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+        <g transform="translate(60,60)">
+          <circle r="50" fill="#BFA052"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(0)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(36)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(72)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(108)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(144)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(180)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(216)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(252)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(288)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#BFA052" transform="rotate(324)"/>
+          <circle r="45" fill="#0E1C2F"/>
+          <circle r="9" fill="#BFA052"/><circle r="5" fill="#0E1C2F"/>
+          <circle cx="0" cy="-22" r="4" fill="#070E18" stroke="#BFA052" stroke-width="1.5"/>
+          <circle cx="0" cy="-22" r="2" fill="#BFA052"/>
+          <rect x="-15" y="-18" width="30" height="42" rx="5.5" fill="#E8EEF4"/>
+          <rect x="-5" y="20" width="10" height="6" rx="2" fill="#0E1C2F"/>
+          <text x="0" y="-3" font-family="'Barlow Condensed',sans-serif" font-size="14" font-weight="800" fill="#0E1C2F" text-anchor="middle" letter-spacing="1.5">PHI</text>
+          <line x1="-11" y1="2" x2="11" y2="2" stroke="#BFA052" stroke-width="0.7" opacity="0.6"/>
+          <text x="0" y="11" font-family="'Barlow Condensed',sans-serif" font-size="4.5" font-weight="700" fill="#1A3A6B" text-anchor="middle" letter-spacing="1.5">FACILITIES</text>
+          <text x="0" y="19" font-family="serif" font-size="5" fill="#BFA052" text-anchor="middle">★  ★  ★</text>
+        </g>
+      </svg>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(191,160,82,0.55);text-transform:uppercase;margin-top:16px;">Command</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;color:rgba(242,237,228,0.2);margin-top:4px;">#0E1C2F · #BFA052</div>
+    </div>
+    <div style="background:#1C1C1C;padding:48px;display:flex;flex-direction:column;align-items:center;">
+      <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+        <g transform="translate(60,60)">
+          <circle r="50" fill="#C0392B"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(0)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(36)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(72)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(108)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(144)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(180)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(216)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(252)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(288)"/>
+          <rect x="-6" y="-58" width="12" height="16" rx="2.5" fill="#C0392B" transform="rotate(324)"/>
+          <circle r="45" fill="#1C1C1C"/>
+          <circle r="9" fill="#C0392B"/><circle r="5" fill="#1C1C1C"/>
+          <circle cx="0" cy="-22" r="4" fill="#0A0A0A" stroke="#C0392B" stroke-width="1.5"/>
+          <circle cx="0" cy="-22" r="2" fill="#C0392B"/>
+          <rect x="-15" y="-18" width="30" height="42" rx="5.5" fill="#F0EDEA"/>
+          <rect x="-5" y="20" width="10" height="6" rx="2" fill="#1C1C1C"/>
+          <text x="0" y="-3" font-family="'Barlow Condensed',sans-serif" font-size="14" font-weight="800" fill="#1C1C1C" text-anchor="middle" letter-spacing="1.5">PHI</text>
+          <line x1="-11" y1="2" x2="11" y2="2" stroke="#C0392B" stroke-width="0.7" opacity="0.6"/>
+          <text x="0" y="11" font-family="'Barlow Condensed',sans-serif" font-size="4.5" font-weight="700" fill="#5A1A1A" text-anchor="middle" letter-spacing="1.5">FACILITIES</text>
+          <text x="0" y="19" font-family="serif" font-size="5" fill="#C0392B" text-anchor="middle">★  ★  ★</text>
+        </g>
+      </svg>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(192,57,43,0.55);text-transform:uppercase;margin-top:16px;">Iron</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;color:rgba(242,237,228,0.2);margin-top:4px;">#1C1C1C · #C0392B</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <p style="font-size:13px;color:rgba(238,235,230,0.35);margin-bottom:5px;letter-spacing:0.04em;">PHI Facilities — Brand Identity System 2026</p>
+    <p>Patriot Holdings International · phifacilities.com · patriotholdingsinternational.com</p>
+    <p style="margin-top:3px;">tripcontracting.com (Coming Soon) · United States Operations</p>
+  </div>
+  <div style="text-align:right;">
+    <p style="font-size:13px;color:rgba(238,235,230,0.35);margin-bottom:5px;">Confidential — Internal Use Only</p>
+    <p>Mark: Gear + Dog Tag · Heritage · Command · Iron</p>
+  </div>
+</footer>
+
+</body>
+</html>
